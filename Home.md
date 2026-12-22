@@ -3,4 +3,4 @@ logwright turns game logs, crash folders and play sessions into findings: error 
 - [Getting started](Getting-Started): what to install, then the plugin, then a first query.
 - [Troubleshooting](Troubleshooting): errors and their fixes.
 - [Command list](Command-List): every command of `lgw.py` 0.2.0 with its options, from the tool's own help.
-- The [README](https://github.com/m4bwav/logwright#readme) lists every command.
+- The [README](https://github.com/m4bwav/logwright#readme) has the overview.
