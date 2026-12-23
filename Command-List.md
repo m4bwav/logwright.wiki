@@ -1,6 +1,6 @@
 <!-- wikiwright commands: written from the tool's own help. Run the command again instead of editing. -->
 
-Every command of `lgw.py` 0.2.0, printed from the tool's own help.
+Every command of `lgw.py` 0.2.1, printed from the tool's own help.
 
 | command | what it does |
 |---|---|
@@ -9,7 +9,7 @@ Every command of `lgw.py` 0.2.0, printed from the tool's own help.
 | [`query`](#query) | session log(s) to findings |
 | [`agent`](#agent) | tool, skill and subagent cost from Claude Code transcripts |
 | [`privacy`](#privacy) | scan a game repo for network sends and device IDs |
-| [`doctor`](#doctor) |  |
+| [`doctor`](#doctor) | version, Python, and whether the transcripts folder is there |
 
 ## schema
 
@@ -116,6 +116,8 @@ options:
 </details>
 
 ## doctor
+
+Version, Python, and whether the transcripts folder is there
 
 <details><summary>Usage and options</summary>
 
